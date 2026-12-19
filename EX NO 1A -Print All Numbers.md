@@ -1,5 +1,5 @@
 # EX 1A Print All Numbers 
-## DATE: 6.8.25
+## DATE: 18.12.26
 ## AIM:
 To Write a Java program that takes an integer input N from the user and prints all the numbers from 1 to N, separated by spaces, on a single line..
 
@@ -20,8 +20,8 @@ To Write a Java program that takes an integer input N from the user and prints a
 ```
 /*
 Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: Hema Dharshini N
+Register Number: 212223220034
 */
 import java.util.Scanner;
 public class PrintNumbers {
