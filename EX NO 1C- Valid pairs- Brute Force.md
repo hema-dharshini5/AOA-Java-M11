@@ -1,6 +1,6 @@
 
 # EX 1C Valid Pairs using Brute Force Approach
-## DATE: 21.8.25
+## DATE: 19.12.26
 ## AIM:
 To write a Java program to for given constraints.
 Given an integer array nums and an integer k, return the number of pairs (i, j) where i < j such that |nums[i] - nums[j]| == k.
@@ -33,8 +33,8 @@ x if x >= 0.
 ```
 /*
 Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: HEMADHARSHINI N
+Register Number: 212223220034
 */
 import java.util.Scanner;
 public class CountPairsWithDifference {
